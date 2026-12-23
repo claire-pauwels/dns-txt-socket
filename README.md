@@ -1,0 +1,1 @@
+Queries TXT records for names received over a Unix socket and prints results in sorted order, one record per line.
